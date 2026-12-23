@@ -1,0 +1,19 @@
+{
+  "name": "stock-trend-pattern",
+  "version": "1.0.0",
+  "private": false,
+  "description": "输入股票标的，自动分析道氏三级趋势与 84 个经典技术形态（A股/港股/美股，零依赖）",
+  "main": "lib/analyze.js",
+  "bin": {
+    "stock-ta": "scripts/analyze.js"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "analyze": "node scripts/analyze.js"
+  },
+  "keywords": ["股票", "技术分析", "道氏理论", "K线形态", "candlestick", "dow-theory", "technical-analysis"],
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  }
+}
